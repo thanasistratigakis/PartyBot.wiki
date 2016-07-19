@@ -11,5 +11,8 @@ Firebase Data Structure:
 * Songs
   * songID
     * SongInfo
+* Playlists
+  * partyId
+    * songID
 
 
